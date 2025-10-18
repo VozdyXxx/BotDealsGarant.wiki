@@ -64,9 +64,9 @@ We welcome contributions! Please check our [Contributing Guidelines](Contributin
 
 ## 📞 Support
 
-- 🐛 **Found a bug?** [Report it here](https://github.com/VozdyXxx/BotDealsGarant/issues/new?template=bug_report.md)
-- 💡 **Have an idea?** [Request a feature](https://github.com/VozdyXxx/BotDealsGarant/issues/new?labels=enhancement&template=feature_request.md)
-- ❓ **Need help?** [Ask a question](https://github.com/VozdyXxx/BotDealsGarant/issues/new?template=question.md)
+- 🐛 **Found a bug?** [Report it here](https://github.com/VozdyXxx/BotDealsGarant/issues/3)
+- 💡 **Have an idea?** [Request a feature](https://github.com/VozdyXxx/BotDealsGarant/issues/2)
+- ❓ **Need help?** [Ask a question](https://github.com/VozdyXxx/BotDealsGarant/issues/1)
 - 💬 **Quick chat?** Contact [@Breathe_VozdyX](https://t.me/Breathe_VozdyX) on Telegram
 
 ---
